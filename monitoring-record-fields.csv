@@ -1,0 +1,17 @@
+field,label,type,allowed_values,notes
+record_id,Record ID,text,,System generated; no personal identifiers
+date,Date recorded,date,,
+location,Location,select_one,from location list,Area level only; no household address
+monitor_id,Monitor ID,text,,
+concern_type,Type of protection concern,select_one,Family separation; Lack of documentation; Denial of resources; Psychosocial distress; Child labour; Physical assault; Exclusion of persons with disabilities; Threats or intimidation; Early marriage risk; Movement restrictions; Other,
+risk_level,Risk level,select_one,Low; Medium; High,High risk triggers same-day referral
+women,Women affected,integer,>=0,
+men,Men affected,integer,>=0,
+girls,Girls affected,integer,>=0,
+boys,Boys affected,integer,>=0,
+disability_involved,Person with a disability involved,binary,1 Yes; 0 No,
+referred,Referred to a service,binary,1 Yes; 0 No,
+service,Service referred to,select_one,Case management; Legal aid; Health; Psychosocial support; Shelter; Community structures; Not referred,
+response_status,Response status,select_one,Resolved; Ongoing follow-up; Referred awaiting feedback; No action possible,Update at each follow-up
+counts_as_indicator,Counts towards indicator reporting,select_one,Yes; No,Set by the protection officer
+summary,Short summary,text,,No names; no details that identify a person

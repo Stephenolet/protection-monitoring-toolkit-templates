@@ -1,0 +1,21 @@
+{
+  "upload_type": "other",
+  "title": "Protection Monitoring Tool Kit",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Generic protection monitoring templates for displacement settings: household survey, key informant interview guide, focus group guide, consent statements and fields for logging protection concerns. Organisation names, locations and contacts have been removed.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "protection monitoring",
+    "interview guide",
+    "focus group",
+    "informed consent",
+    "humanitarian"
+  ]
+}
